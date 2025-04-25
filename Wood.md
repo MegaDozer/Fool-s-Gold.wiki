@@ -1,0 +1,1 @@
+## Blended wood is found in the Blended biome. it is so resistant to blast it has 2,158 blast res.
